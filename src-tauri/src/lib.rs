@@ -1,5 +1,6 @@
 pub mod data;
 pub mod extract;
+pub mod findings;
 pub mod index;
 pub mod reader;
 pub mod things;
